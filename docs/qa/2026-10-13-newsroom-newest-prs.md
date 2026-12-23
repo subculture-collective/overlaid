@@ -1,6 +1,6 @@
 # Newsroom PRs 3–7 comparison and verification
 
-Reviewed the exact source heads below. PRs 1 and 2 retain the heads used in the earlier [reliability comparison](2026-10-13-newsroom-fork-fixes.md). Source branches were fetched into the disposable comparison clone; the owner's clean `/home/onnwee/Work/Forks/newsroom` checkout and other worktrees were not modified.
+Reviewed the exact source heads below. PRs 1 and 2 retain the heads used in the earlier [reliability comparison](2026-10-13-newsroom-fork-fixes.md). Source branches were fetched into the disposable comparison clone; the owner's clean `~/Work/Forks/newsroom` checkout and other worktrees were not modified.
 
 | Source PR | Head | Over-Laid adaptation |
 | --- | --- | --- |

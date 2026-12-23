@@ -5,10 +5,10 @@ GitHub Actions runs both workflows. `.github/workflows/pr-ci.yml` retains
 race pass and the 35-minute verification bound, and a frontend job
 builds/validates the image on PRs. `.github/workflows/deploy.yml` runs on main
 pushes and manual main dispatch, joins the tailnet and deploys the exact revision
-to the existing NUC `overlaid-web-1`, Compose service `web`.
+to the existing production server `overlaid-web-1`, Compose service `web`.
 
 The operator-owned frontend-only baseline retains host networking, the read-only
-production nginx bind, LAN listener `10.0.0.56:3083`, existing loopback API proxy
+production nginx bind, LAN listener `192.0.2.56:3083`, existing loopback API proxy
 at `127.0.0.1:3084`, restart policy, memory limit and logging. The build explicitly uses
 `VITE_API_BASE_URL=https://overlaid.subcult.tv`; an empty value would make the
 overlay client fall back to port8080. Overlay SUBCULT assets and app-specific Overlaid

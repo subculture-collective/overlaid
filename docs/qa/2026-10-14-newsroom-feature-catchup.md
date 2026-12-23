@@ -1,6 +1,6 @@
 # Newsroom final feature catch-up
 
-The user confirmed full feature catch-up for PRs #8–#17. The previous #1–#7 heads are unchanged. This pass uses the integrated #17 head as its fixed cutoff; it does not claim coverage of later source arrivals. Over-Laid base is `033e288`, main after merged PR #48. The owner's `/home/onnwee/Work/Forks/newsroom` checkout remains clean and unchanged; fetched source refs live in the disposable comparison clone.
+The user confirmed full feature catch-up for PRs #8–#17. The previous #1–#7 heads are unchanged. This pass uses the integrated #17 head as its fixed cutoff; it does not claim coverage of later source arrivals. Over-Laid base is `033e288`, main after merged PR #48. The owner's `~/Work/Forks/newsroom` checkout remains clean and unchanged; fetched source refs live in the disposable comparison clone.
 
 | Source PR | Capability | Reviewed head |
 | --- | --- | --- |

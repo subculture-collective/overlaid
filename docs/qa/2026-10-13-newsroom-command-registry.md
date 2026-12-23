@@ -8,7 +8,7 @@ Newsroom Twitch actions now use the general bot command registry and dispatcher.
 - Regression coverage verifies supporter roles, cooldowns, renamed and paused commands, capture plan admission, queued pause fencing, immutable published events, command/alias collisions in both directions, import name collisions, and deletion surviving import replay.
 - The isolated browser preview listed all four seeded actions in Chat with Edit, Enable/Pause, and Delete controls. It renamed `news` to `submit`, selected Subscriber or VIP, saved without a static response, enabled and paused the entry, then created and deleted a bare-link capture action.
 - Restarting the isolated API retained the renamed command, supporter role, paused state, and import marker. The deleted capture entry remained absent. Desktop layout had no horizontal overflow.
-- Screenshot: `/home/onnwee/.t3/userdata/browser-artifacts/browser-screenshot-127-0-0-1-mv7e7l4z-c7a1b82b.png`.
+- Screenshot: `~/.t3/userdata/browser-artifacts/browser-screenshot-127-0-0-1-mv7e7l4z-c7a1b82b.png`.
 
 Preview data lives under `/tmp/overlaid-newsroom-qa/`, with API port 41881 and web port 41882. Twitch and provider credentials were disabled. No real messages or external enrichment calls were sent. This receipt supplements the [Newsroom rebuild evidence](2026-10-13-newsroom-rebuild.md).
 
