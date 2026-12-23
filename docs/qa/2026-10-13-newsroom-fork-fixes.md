@@ -1,6 +1,6 @@
 # Newsroom fork comparison and fixes
 
-Compared the clean Kvant checkout `/home/onnwee/Work/Forks/newsroom` at `b435e064a48f23462e48d441e39f345d3505b6c3`, its recent fix history, the two open reliability PRs, and the active Newsroom broadcast-session worktree. The fork and its worktrees were read only. Over-Laid's earlier uncommitted integration and unified Chat command manager were preserved.
+Compared the clean development host checkout `~/Work/Forks/newsroom` at `b435e064a48f23462e48d441e39f345d3505b6c3`, its recent fix history, the two open reliability PRs, and the active Newsroom broadcast-session worktree. The fork and its worktrees were read only. Over-Laid's earlier uncommitted integration and unified Chat command manager were preserved.
 
 ## Comparison
 

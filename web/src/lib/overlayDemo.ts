@@ -25,7 +25,7 @@ export const demoEvents: DemoEvent[] = [
   { type: 'alert', source: 'twitch', title: 'New follower', message: 'zinefiend is in the building.', severity: 'info', data: { kind: 'follow' } },
   { type: 'alert', source: 'twitch', title: 'Sub × 6 months', message: 'nightshift_dev: still here, still building.', severity: 'success', data: { kind: 'subscription' } },
   { type: 'alert', source: 'twitch', title: '500 bits', message: 'doorperson: for the door fund.', severity: 'warning', data: { kind: 'bits' } },
-  { type: 'alert', source: 'homelab', title: 'Almaz disk at 91%', message: 'Media pool needs attention after stream.', severity: 'error' },
+  { type: 'alert', source: 'homelab', title: 'Media server disk at 91%', message: 'Media pool needs attention after stream.', severity: 'error' },
   {
     type: 'alert',
     source: 'demo',

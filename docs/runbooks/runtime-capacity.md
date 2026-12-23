@@ -26,7 +26,7 @@ This qualifies the initial global sweep and restart path for retained chat input
 
 ## Finite local observations
 
-One uncached Go 1.26.0 race run on Kvant, October 16, 2026, using the owned disposable PostgreSQL tmpfs fixture recorded:
+One uncached Go 1.26.0 race run on the development host, October 16, 2026, using the owned disposable PostgreSQL tmpfs fixture recorded:
 
 | Loaded runtimes | Construction/startup | Processing first commands | Shutdown | Sampled populated Go heap | Sampled goroutines | Sampled product-role DB sessions |
 | --- | --- | --- | --- | --- | --- | --- |
